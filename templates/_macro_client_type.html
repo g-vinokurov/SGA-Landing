@@ -1,0 +1,10 @@
+{% macro render_clients_types(clients_types) %}
+  {% for item in clients_types %}
+    <div class="row py-2">
+      <div class="col-1 d-flex justify-content-end align-items-center p-0 py-sm-1">
+        <img src="/static/img/star-fill.svg" class="w-50">
+      </div>
+      <div class="col-11 d-flex align-items-center">{{ item }}</div>
+    </div>
+  {% endfor %}
+{% endmacro %}

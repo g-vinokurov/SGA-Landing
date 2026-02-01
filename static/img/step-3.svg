@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="161.664" height="140.111">
+    <defs>
+        <clipPath id="g" clipPathUnits="userSpaceOnUse">
+            <path d="M935.64 638.28h350.4V258.6h-350.4z"/>
+        </clipPath>
+        <clipPath id="a" clipPathUnits="userSpaceOnUse">
+            <path d="M59.64 810.12h350.4V430.44H59.64Z"/>
+        </clipPath>
+        <clipPath id="c" clipPathUnits="userSpaceOnUse">
+            <path d="M351.96 638.16h349.92V258.48H351.96Z"/>
+        </clipPath>
+        <clipPath id="d" clipPathUnits="userSpaceOnUse">
+            <path d="M425.64 314.4H628.2V180H425.64Z"/>
+        </clipPath>
+        <clipPath id="e" clipPathUnits="userSpaceOnUse">
+            <path d="M643.8 810.12h349.92V430.44H643.8Z"/>
+        </clipPath>
+        <clipPath id="f" clipPathUnits="userSpaceOnUse">
+            <path d="M717.96 486.36h202.08v-134.4H717.96Z"/>
+        </clipPath>
+        <clipPath id="b" clipPathUnits="userSpaceOnUse">
+            <path d="M133.8 486.36h202.08v-134.4H133.8Z"/>
+        </clipPath>
+        <clipPath id="h" clipPathUnits="userSpaceOnUse">
+            <path d="M1009.8 314.4h202.08V180H1009.8Z"/>
+        </clipPath>
+        <clipPath id="i" clipPathUnits="userSpaceOnUse">
+            <path d="M1227.96 810.12h349.92V430.44h-349.92z"/>
+        </clipPath>
+        <clipPath id="j" clipPathUnits="userSpaceOnUse">
+            <path d="M1301.64 486.36h202.56v-134.4h-202.56Z"/>
+        </clipPath>
+        <clipPath id="k" clipPathUnits="userSpaceOnUse">
+            <path d="M1519.8 638.16h350.4V258.48h-350.4z"/>
+        </clipPath>
+        <clipPath id="l" clipPathUnits="userSpaceOnUse">
+            <path d="M1593.96 314.04h202.08v-134.4h-202.08z"/>
+        </clipPath>
+        <clipPath id="m" clipPathUnits="userSpaceOnUse">
+            <path d="M0 1080h1920V0H0Z"/>
+        </clipPath>
+    </defs>
+    <g clip-path="url(#m)" transform="matrix(1.33333 0 0 -1.33333 -1010.824 943.96)">
+        <path d="m0 0 26.836 46.01a1.496 1.496 0 0 0 2.588.001L56.265-.001V0a1.16 1.16 0 0 0-1.002-1.745H1.001A1.16 1.16 0 0 0 0 0Zm-4.201-.585a5.21 5.21 0 0 1 5.202-5.202h54.262a5.209 5.209 0 0 1 5.125 4.314 5.205 5.205 0 0 1-.632 3.509L32.915 48.048a5.54 5.54 0 0 1-9.57 0L-3.491 2.038a5.199 5.199 0 0 1-.71-2.622zm30.312 6.923a2.022 2.022 0 0 0 3.45 1.429 2.02 2.02 0 1 0-3.45-1.429m0 8.083v16.167a2.02 2.02 0 0 0 4.042 0V14.421a2.021 2.021 0 0 0-4.042 0M46.319-38.12h38.396v-2.021a10.117 10.117 0 0 0-10.104-10.104h-92.958a10.117 10.117 0 0 0-10.104 10.104v2.021H9.945m-6.058 0h42.329m40.519 4.041h-4.041v54.562A10.12 10.12 0 0 1 72.59 30.588H52.382a2.021 2.021 0 0 1 0-4.042H72.59a6.072 6.072 0 0 0 4.285-1.777 6.074 6.074 0 0 0 1.777-4.286v-54.562h-101.04v54.562a6.07 6.07 0 0 0 6.062 6.063H3.882a2.02 2.02 0 1 1 0 4.042h-20.208A10.117 10.117 0 0 1-26.43 20.483v-54.562h-4.042a2.024 2.024 0 0 1-2.02-2.02v-4.042a14.153 14.153 0 0 1 4.148-9.997 14.159 14.159 0 0 1 9.997-4.149h92.958a14.159 14.159 0 0 1 9.997 4.149 14.153 14.153 0 0 1 4.148 9.997v4.042c0 .536-.213 1.05-.591 1.429a2.026 2.026 0 0 1-1.429.591z" style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none" transform="translate(790.61 657.174)"/>
+    </g>
+</svg>

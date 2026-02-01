@@ -1,0 +1,13 @@
+{% macro render_features(features) %}
+  {% for feature in features %}
+    <div class="col-10 col-sm-6 col-lg-4 d-flex flex-column justify-content-start p-3">
+      <div class="d-flex justify-content-center align-items-center">
+        <img src="/static/img/{{ feature['logo'] }}" class="feature-logo">
+      </div>
+      <div class="d-flex flex-column justify-content-start">
+        <div class="feature-title">{{ feature["title"]|upper }}</div>
+        <div class="feature-description">{{ feature["description"] }}</div>
+      </div>
+    </div>
+  {% endfor %}
+{% endmacro %}

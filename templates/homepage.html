@@ -1,0 +1,238 @@
+{% extends "base.html" %}
+
+{% from "_macro_process_step.html" import render_process_steps %}
+{% from "_macro_features.html" import render_features %}
+{% from "_macro_client.html" import render_clients %}
+{% from "_macro_client_type.html" import render_clients_types %}
+
+{% set process_steps = [
+  {"title": "Система наблюдения",
+   "description": "Формируем систему наблюдения с удобным вводом данных"},
+  {"title": "Лёгкое планирование",
+   "description": "Избавляем от сложностей планирования"},
+  {"title": "Поиск ошибок",
+   "description": "Обозначаем слабые места и ошибки во время полевых работ"},
+  {"title": "Контроль данных",
+   "description": "Проводим контроль качества собираемых данных"},
+  {"title": "Автообработка данных",
+   "description": "Автоматически обрабатываем данные на месте"},
+  {"title": "Результат на месте",
+   "description": "Получаем результат на месте и загружаем его в удобном для вас формате"}]
+%}
+
+{% set features = [
+  {"title": "Единый софт", "description": "для сбора и обработки данных", "logo": "unified-software-2.svg"},
+  {"title": "Минимизация рисков", "description": "сбора некачественных данных и обработки", "logo": "debug.svg"},
+  {"title": "Сокращение сроков в 2 раза", "description": "за счёт оптимизации процессов", "logo": "speedometer.svg"},
+  {"title": "Экономия 40%", "description": "от общей суммы", "logo": "chart-fill.svg"},
+  {"title": "Без человеческого фактора", "description": "автоматизированная обработка данных", "logo": "robot.svg"},
+  {"title": "Оперативность", "description": "принятия решений в полевых условиях", "logo": "check-circle.svg"},
+  {"title": "Объединение", "description": "полевых работ, обработки и интерполяции", "logo": "compass.svg"}]
+%}
+
+{% set clients = [
+  "Росгеология", "PetroGM", "ННТЦ", "ГеоПрайм", "Digital Field Technologies"]
+%}
+
+{% set clients_types = [
+  "Снимают данные в поле и работают с сейсмическими станциями",
+  "Используют данные геологоразведки",
+  "Обрабатывают данные сейсморазведки",
+  "Разрабатывают и обслуживают геофизическое ПО",
+  "Разрабатывают геофизическое оборудование",
+  "Исследуют недра"]
+%}
+
+{% block metatags %}
+  <meta name="description" content="SmartGeo Adviser - программное обеспечение для автоматизации контроля качества и обработки данных сейсморазведки">
+{% endblock %}
+
+{% block title %}
+  SmartGeo Adviser - ПО для сейсморазведки
+{% endblock %}
+
+{% block styles %}
+  {% include "_style_homepage.html" %}
+{% endblock %}
+
+{% block content %}
+  <nav class="navbar navbar-expand-md bg-white sticky-top">
+    <div class="container-sm">
+      <a class="navbar-brand flex-md-grow-0" href="#">
+        <div class="d-flex align-items-center">
+          <img src="static/img/logo.svg" alt="SMART Geoadviser" width="100">
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav me-auto mb-2 mb-md-0">
+          <li class="nav-item border-bottom border-bottom-md-0">
+            <a class="nav-link lh-1 py-0 fw-bold py-3 active" href="#about-us">О нас</a>
+          </li>
+          <li class="nav-item border-bottom border-bottom-md-0">
+            <a class="nav-link lh-1 py-0 fw-bold py-3" href="#features">Преимущества</a>
+          </li>
+          <li class="nav-item border-bottom border-bottom-md-0">
+            <a class="nav-link lh-1 py-0 fw-bold py-3" href="#clients">Клиенты</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link lh-1 py-0 fw-bold py-3" href="#contacts">Контакты</a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center justify-content-center justify-content-md-right">
+          <a class="btn btn-smartgeo rounded-pill fw-bold" href="#contacts">Связаться с нами</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="bg-white py-5" id="hero">
+    <div class="container-sm hero-container">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6">
+          <div class="mx-5 my-3 hero-logo">
+            <img src="/static/img/logo.svg" alt="SMART Geoadviser" class="w-100">
+          </div>
+          <p class="text-center fw-bold hero-description">
+            ПО для автоматизации контроля качества и обработки данных сейсморазведки
+          </p>
+          <div class="text-center fw-bold hero-slogan">
+            ЧЕСТНЫЕ ДАННЫЕ И БЫСТРЫЙ РЕЗУЛЬТАТ
+          </div>
+        </div>
+        <div class="col-12 col-md-6 my-3 my-md-0">
+          <div class="position-relative mx-3 mx-md-0">
+            <img src="/static/img/proto.png" alt="seismic exploration software" class="d-none d-md-block w-100 hero-proto">
+            <img src="/static/img/proto.jpg" alt="seismic exploration software" class="d-block d-md-none w-100 hero-proto">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-3" id="about-us">
+    <div class="container-sm about-us-container">
+      <h1 class="smartgeo-title">SmartGeo Adviser - это</h1>
+      {{ render_process_steps(process_steps) }}
+    </div>
+  </section>
+
+  <section class="bg-white py-3" id="features">
+    <div class="container-sm features-container">
+      <div class="row d-flex justify-content-center align-items-stretch">
+        {{ render_features(features) }}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-5" id="clients">
+    <div class="container-sm clients-container">
+      <div class="smartgeo-title py-3">
+        Клиенты
+      </div>
+      <div class="smartgeo-title clients-title py-3">
+        Мы работаем с компаниями, которые...
+      </div>
+      <div class="clients-types">
+        {{ render_clients_types(clients_types) }}
+      </div>
+      <div class="smartgeo-title clients-title py-3 text-center">
+        В наших технологиях уже заинтересованы
+      </div>
+      <div class="row justify-content-center">
+        {{  render_clients(clients) }}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-5" id="contacts">
+    <div class="container-sm contacts-container">
+      <div class="smartgeo-title">
+        Контакты
+      </div>
+      <div class="row">
+        <div class="col-12 col-md-6">
+          <div class="d-flex flex-column">
+            <div class="d-flex align-items-center my-1 contact-item">
+              <div class="p-2">
+                <img src="/static/img/phone.svg" class="contact-icon">
+              </div>
+              <div class="d-flex align-items-center ms-3 contact-item-content">
+                <a class="text-dark text-decoration-none" href="tel:+79050744962">+7-905-074-49-62</a>
+              </div>
+            </div>
+            <div class="d-flex align-items-center my-1 contact-item">
+              <div class="p-2">
+                <img src="/static/img/envelope-at.svg" class="contact-icon">
+              </div>
+              <div class="d-flex align-items-center ms-3 contact-item-content">
+                <a class="text-dark text-decoration-none" href="mailto:smartgeoad@gmail.com">smartgeoad@gmail.com</a>
+              </div>
+            </div>
+            <div class="d-flex align-items-center my-1 contact-item">
+              <div class="p-2">
+                <img src="/static/img/geo-alt.svg" class="contact-icon">
+              </div>
+              <div class="d-flex align-items-center ms-3 contact-item-content">
+                <a class="text-dark text-decoration-none">630090, г Новосибирск, ул Инженерная, д 20, офис 4</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          {# <!-- <form id="drop-us-line-form" action="" method="post" autocomplete=off>
+            {{ form.csrf_token() }}
+            <br>
+            <div class="row">
+              <div class="col-12">
+                {{ form.name(class="form-control", placeholder="Ваше имя") }}
+              </div>
+            </div>
+            <br>
+            <div class="row">
+              <div class="col-12">
+                {{ form.email(class="form-control", type="email", placeholder="Email") }}
+              </div>
+            </div>
+            <br>
+            <div class="row">
+              <div class="col-12">
+                {{ form.data(class="form-control", placeholder="Введите Ваш вопрос", rows="5") }}
+              </div>
+            </div>
+            <br>
+            {% if form_is_sent %}
+              <div class="alert alert-secondary rounded-pill text-center" role="alert">
+                Форма успешно отправлена
+              </div>
+            {% endif %}
+              <div class="d-flex justify-content-center">
+                {{ form.submit(type="submit", class="btn btn-smartgeo rounded-pill fw-bold px-3", id="btn-send-feedback", value="Отправить") }}
+              </div>
+          </form> --> #}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-3" id="assistance">
+    <div class="container-sm assistance-container">
+      <div class="row justify-content-center">
+        <div class="col-6 col-sm-4 col-md-3">
+          <a href="https://fasie.ru/" target="_blank">
+            <img src="/static/img/fsi-logo.png" alt="Фонд содействия инновациям" class="w-100">
+          </a>
+        </div>
+      </div>
+      <div class="smartgeo-title assistance-title text-center py-3">
+        Проект выполнен при поддержке «Фонда содействия инновациям» в рамках федерального проекта «Платформа университетского технологического предпринимательства»
+      </div>
+      <div class="text-center">&copy; ООО "Смартгео Эдвайзер", 2022-{{ curr_year }}</div>
+    </div>
+  </section>
+{% endblock %}
+
+{% block scripts %}
+{% endblock %}

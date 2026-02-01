@@ -1,0 +1,284 @@
+<style>
+    :root {
+        --sga-color: #F7A84D;
+        --sga-font-family: 'Nunito', sans-serif;
+        --sga-step-circle-size: 3rem;
+        --sga-step-circle-font-size: 2rem;
+        --sga-step-circle-padding: .625rem;
+        --sga-step-title-font-size: 1.25rem;
+        --sga-step-description-font-size: 1.125rem;
+        --sga-feature-logo-sise: 6rem;
+        --sga-feature-font-size: 1rem;
+        --sga-client-circle-size: 5rem;
+        --sga-contact-icon-size: 2rem;
+        --sga-smartgeo-title-font-size: 2rem;
+        --sga-contact-item-content-font-size: 1rem;
+    }
+
+    section {
+        scroll-margin-top: 4rem;
+    }
+
+    .btn-smartgeo {
+        font-family: var(--sga-font-family);
+        background-color: var(--sga-color) !important;
+        color: var(--bs-white) !important;
+    }
+
+    .smartgeo-title {
+        font-family: var(--sga-font-family);
+        font-size: var(--sga-smartgeo-title-font-size);
+        font-weight: bold;
+    }
+
+    .navbar-toggler, .navbar-toggler:focus:not(:focus-visible) {
+        box-shadow: none;
+        border-width: 0;
+    }
+
+    .nav-item {
+        font-family: var(--sga-font-family);
+    }
+
+    .hero-container .hero-description {
+        font-family: var(--sga-font-family);
+        font-size: 1rem;
+    }
+
+    .hero-container .hero-slogan {
+        font-family: var(--sga-font-family);
+        font-size: 1.25rem;
+        color: var(--sga-color);
+    }
+
+    .hero-container .hero-proto {
+        border-radius: 1.5rem;
+    }
+
+    .about-us-container .step-picture {
+        min-width: 75%;
+    }
+
+    .about-us-container .step-circle {
+        min-width: var(--sga-step-circle-size);
+        min-height: var(--sga-step-circle-size);
+        width: var(--sga-step-circle-size);
+        height: var(--sga-step-circle-size);
+        background-color: var(--sga-color);
+        padding: var(--sga-step-circle-padding);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: var(--sga-font-family);
+        font-size: var(--sga-step-circle-font-size);
+        color: var(--bs-white);
+    }
+
+    .about-us-container .step-title {
+        min-height: var(--sga-step-circle-size);
+        font-family: var(--sga-font-family);
+        font-size: var(--sga-step-title-font-size);
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+    }
+
+    .about-us-container .step-line {
+        min-height: 5rem;
+        width: 0.25rem;
+        background-color: var(--sga-color);
+    }
+
+    .about-us-container .step-description {
+        font-family: var(--sga-font-family);
+        font-size: var(--sga-step-description-font-size);
+        display: flex;
+        align-items: center;
+    }
+
+    .features-container {
+        font-family: var(--sga-font-family);
+    }
+
+    .features-container .feature-logo {
+        height: var(--sga-feature-logo-sise);
+        padding: calc(0.1 * var(--sga-feature-logo-sise));
+    }
+
+    .features-container .feature-title, .features-container .feature-description {
+        font-size: var(--sga-feature-font-size);
+        text-align: center;
+    }
+
+    .features-container .feature-title {
+        color: var(--sga-color);
+    }
+
+    .clients-container .client-circle {
+        min-width: var(--sga-client-circle-size);
+        min-height: var(--sga-client-circle-size);
+        width: var(--sga-client-circle-size);
+        height: var(--sga-client-circle-size);
+        border: 3px solid var(--sga-color);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10%;
+    }
+
+    .clients-container .clients-types {
+        font-family: var(--sga-font-family);
+    }
+
+    .contacts-container .contact-item .contact-icon {
+        min-width: var(--sga-contact-icon-size);
+        min-height: var(--sga-contact-icon-size);
+        width: var(--sga-contact-icon-size);
+        height: var(--sga-contact-icon-size);
+    }
+
+    .contacts-container, .assistance-container {
+        font-family: var(--sga-font-family);
+    }
+
+    .contacts-container .contact-item .contact-item-content {
+        font-size: var(--sga-contact-item-content-font-size);
+    }
+
+    @media (min-width: 576px) {
+        :root {
+            --sga-step-circle-size: 3.25rem;
+            --sga-step-circle-font-size: 2.5rem;
+            --sga-step-circle-padding: .625rem;
+            --sga-step-title-font-size: 1.125rem;
+            --sga-step-description-font-size: 0.875rem;
+            --sga-feature-logo-sise: 5rem;
+            --sga-feature-font-size: 0.875rem;
+            --sga-client-circle-size: 7rem;
+            --sga-contact-icon-size: 2rem;
+            --sga-smartgeo-title-font-size: 1.75rem;
+        }
+
+        .hero-container .hero-description {
+            font-size: 1.125rem;
+        }
+
+        .hero-container .hero-slogan {
+            font-size: 1.5rem;
+        }
+
+        .about-us-container .process-step:nth-child(odd) .row {
+            flex-direction: row-reverse;
+        }
+
+        .about-us-container .process-step:nth-child(odd) .step-title,
+        .about-us-container .process-step:nth-child(odd) .step-description,
+        .about-us-container .process-step:nth-child(even) .step-picture-inner {
+            justify-content: end;
+            text-align: right;
+        }
+    }
+
+    @media (min-width: 768px) {
+        :root {
+            --sga-step-circle-size: 3.75rem;
+            --sga-step-circle-font-size: 3rem;
+            --sga-step-circle-padding: .75rem;
+            --sga-step-title-font-size: 1.375rem;
+            --sga-step-description-font-size: 1.125rem;
+            --sga-feature-logo-sise: 5rem;
+            --sga-feature-font-size: 1.25rem;
+            --sga-client-circle-size: 9rem;
+            --sga-contact-icon-size: 2.25rem;
+            --sga-smartgeo-title-font-size: 2rem;
+            --sga-contact-item-content-font-size: 1.25rem;
+        }
+
+        .hero-container .hero-slogan {
+            font-size: 1.25rem;
+        }
+
+        .border-bottom-md-0 {
+            border-bottom: 0!important;
+        }
+    }
+
+    @media (min-width: 992px) {
+        :root {
+            --sga-step-circle-size: 4.25rem;
+            --sga-step-circle-font-size: 3.5rem;
+            --sga-step-circle-padding: .875rem;
+            --sga-step-title-font-size: 1.75rem;
+            --sga-step-description-font-size: 1.375rem;
+            --sga-feature-logo-sise: 6rem;
+            --sga-feature-font-size: 1rem;
+            --sga-contact-icon-size: 2.75rem;
+            --sga-smartgeo-title-font-size: 2.25rem;
+            --sga-contact-item-content-font-size: 1.375rem;
+        }
+
+        .hero-container .hero-description {
+            font-size: 1.25rem;
+        }
+
+        .hero-container .hero-slogan {
+            font-size: 1.75rem;
+        }
+
+        .border-bottom-lg-0 {
+            border-bottom: 0!important;
+        }
+
+        .clients-container .clients-types {
+            background: url("/static/img/happy-man.svg");
+            background-repeat: no-repeat;
+            background-size: auto 100%;
+            background-position: right;
+        }
+    }
+
+    @media (min-width: 1200px) {
+        :root {
+            --sga-step-circle-size: 4.75rem;
+            --sga-step-circle-font-size: 4rem;
+            --sga-step-circle-padding: 1rem;
+            --sga-step-title-font-size: 2rem;
+            --sga-step-description-font-size: 1.625rem;
+            --sga-feature-logo-sise: 7.5rem;
+            --sga-feature-font-size: 1.25rem;
+            --sga-contact-icon-size: 3.25rem;
+            --sga-smartgeo-title-font-size: 2.75rem;
+            --sga-contact-item-content-font-size: 1.625rem;
+        }
+
+        .hero-container .hero-description {
+            font-size: 1.5rem;
+        }
+
+        .hero-container .hero-slogan {
+            font-size: 2rem;
+        }
+    }
+
+    @media (min-width: 1400px) {
+
+    }
+
+    .clients-container .clients-title {
+        font-size: calc(0.75 * var(--sga-smartgeo-title-font-size));
+    }
+
+    .assistance-container .assistance-title {
+        font-size: calc(0.6 * var(--sga-smartgeo-title-font-size));
+    }
+
+    .clients-container .clients-types {
+        font-size: calc(0.45 * var(--sga-smartgeo-title-font-size));
+    }
+
+    form#drop-us-line-form .form-control {
+      font-size: calc(0.5 * var(--sga-smartgeo-title-font-size)) !important;
+    }
+</style>

@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="14.4"
+   height="8.1000004"
+   fill="currentColor"
+   class="bi bi-display"
+   viewBox="0 0 14.399999 8.1"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="process-step-6.svg"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs8" />
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:snap-page="false"
+     inkscape:zoom="30.626562"
+     inkscape:cx="-1.4856385"
+     inkscape:cy="4.701801"
+     inkscape:window-width="1366"
+     inkscape:window-height="683"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g949"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <g
+     id="g949"
+     transform="translate(2.263498)">
+    <g
+       style="fill:currentColor"
+       id="g7601"
+       transform="matrix(0.4,0,0,0.4,1.0365018,-0.4)">
+      <path
+         style="fill:#f7a84d;fill-opacity:1;stroke-width:0.75"
+         d="m -0.8575,3.165 c 0.4999998,0 0.4999998,-0.75 0,-0.75 -0.4999998,0 -0.4999998,0.75 0,0.75 z"
+         id="path2488"
+         sodipodi:nodetypes="sss" />
+      <path
+         style="stroke-width:0.75"
+         d="m 0.6425,2.79 c 0,0.4999998 -0.75,0.4999998 -0.75,0 0,-0.4999998 0.75,-0.4999998 0.75,0 z"
+         id="path2486"
+         sodipodi:nodetypes="sss" />
+      <path
+         style="stroke-width:0.75"
+         d="m 1.3925,3.165 c 0.4999998,0 0.4999998,-0.75 0,-0.75 -0.4999998,0 -0.4999998,0.75 0,0.75 z"
+         id="path2-3"
+         sodipodi:nodetypes="sss" />
+      <path
+         d="m -0.75,1 c -0.8881674,0 -1.5,0.7179511 -1.5,1.4285717 V 13.0725 c 0,0.773828 0.646732,1.4275 1.5,1.4275 h 21 c 0.851685,0 1.5,-0.633135 1.5,-1.4275 V 2.4275 C 21.75,1.6453248 21.060917,1 20.25,1 Z m 21,0.4821428 c 0.552285,0 1,0.2728456 1,0.9453572 v 1.4653572 l -23,-7.143e-4 V 2.4275 c 0,-0.5325603 0.4477153,-0.9453572 1,-0.9453572 z M -1.75,13.0725 c 0,-2.899167 0,-8.6975 0,-8.6975 h 3.5 v 9.642858 c 0,0 -1.66666667,0 -2.5,0 -0.5522847,0 -1,-0.412696 -1,-0.945358 z m 4,0.945358 V 4.375 h 19 v 8.6975 c 0,0.532561 -0.447791,0.944989 -1,0.945 z"
+         id="path4"
+         sodipodi:nodetypes="sssssssssssccsssscccsscccssc"
+         style="stroke-width:0.98198" />
+    </g>
+    <g
+       id="g891"
+       transform="translate(0.999502)">
+      <g
+         style="fill:currentColor"
+         id="g848"
+         transform="matrix(1.6666667,0,0,1,-0.45,1.5)">
+        <g
+           style="fill:currentColor"
+           id="g46"
+           transform="translate(-3,-2.2)">
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path44"
+             sodipodi:nodetypes="ssssss" />
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path1903"
+             sodipodi:nodetypes="scsscs" />
+        </g>
+      </g>
+      <g
+         style="fill:currentColor"
+         id="g3228"
+         transform="matrix(1.6666667,0,0,1,-0.45,1.9)">
+        <g
+           style="fill:currentColor"
+           id="g3226"
+           transform="translate(-3,-2.2)">
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3222"
+             sodipodi:nodetypes="ssssss" />
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3224"
+             sodipodi:nodetypes="scsscs" />
+        </g>
+      </g>
+      <g
+         style="fill:currentColor"
+         id="g3236"
+         transform="matrix(1.6666667,0,0,1,-0.45,2.3)">
+        <g
+           style="fill:currentColor"
+           id="g3234"
+           transform="translate(-3,-2.2)">
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3230"
+             sodipodi:nodetypes="ssssss" />
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3232"
+             sodipodi:nodetypes="scsscs" />
+        </g>
+      </g>
+      <g
+         style="fill:currentColor"
+         id="g3244"
+         transform="matrix(1.6666667,0,0,1,-0.45,2.7)">
+        <g
+           style="fill:currentColor"
+           id="g3242"
+           transform="translate(-3,-2.2)">
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3238"
+             sodipodi:nodetypes="ssssss" />
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3240"
+             sodipodi:nodetypes="scsscs" />
+        </g>
+      </g>
+      <g
+         style="fill:currentColor"
+         id="g3252"
+         transform="matrix(1.6666667,0,0,1,-0.45,3.1)">
+        <g
+           style="fill:currentColor"
+           id="g3250"
+           transform="translate(-3,-2.2)">
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3246"
+             sodipodi:nodetypes="ssssss" />
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3248"
+             sodipodi:nodetypes="scsscs" />
+        </g>
+      </g>
+      <g
+         style="fill:currentColor"
+         id="g3260"
+         transform="matrix(1.6666667,0,0,1,-0.45,3.5)">
+        <g
+           style="fill:currentColor"
+           id="g3258"
+           transform="translate(-3,-2.2)">
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3254"
+             sodipodi:nodetypes="ssssss" />
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3256"
+             sodipodi:nodetypes="scsscs" />
+        </g>
+      </g>
+      <g
+         style="fill:currentColor"
+         id="g3268"
+         transform="matrix(1.6666667,0,0,1,-0.45,3.9)">
+        <g
+           style="fill:currentColor"
+           id="g3266"
+           transform="translate(-3,-2.2)">
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3262"
+             sodipodi:nodetypes="ssssss" />
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3264"
+             sodipodi:nodetypes="scsscs" />
+        </g>
+      </g>
+      <g
+         style="fill:currentColor"
+         id="g3276"
+         transform="matrix(1.6666667,0,0,1,-0.45,4.3)">
+        <g
+           style="fill:currentColor"
+           id="g3274"
+           transform="translate(-3,-2.2)">
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3270"
+             sodipodi:nodetypes="ssssss" />
+          <path
+             d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+             style="fill:#f7a84d;fill-opacity:1"
+             transform="matrix(0.2,0,0,0.2,3,2.2)"
+             id="path3272"
+             sodipodi:nodetypes="scsscs" />
+        </g>
+      </g>
+    </g>
+    <g
+       style="fill:#f7a84d;fill-opacity:1"
+       id="g871"
+       transform="matrix(0.22768465,0,0,0.22768465,3.7563442,1.5723153)">
+      <path
+         d="M 0.5,3 0.54,3.87 A 1.99,1.99 0 0 0 0.198,5.181 l 0.637,7 A 2,2 0 0 0 2.826,14 H 9 V 13 H 2.826 A 1,1 0 0 1 1.831,12.09 l -0.637,-7 A 1,1 0 0 1 2.19,4 h 11.62 a 1,1 0 0 1 0.996,1.09 L 14.54,8 h 1.005 L 15.801,5.181 A 2,2 0 0 0 13.81,3 H 9.828 A 2,2 0 0 1 8.414,2.414 L 7.586,1.586 A 2,2 0 0 0 6.172,1 H 2.5 a 2,2 0 0 0 -2,2 z M 6.172,2 A 1,1 0 0 1 6.879,2.293 L 7.586,3 H 2.19 C 1.95,3 1.72,3.042 1.507,3.12 L 1.5,2.98 A 1,1 0 0 1 2.5,2 Z"
+         id="path859"
+         style="fill:#f7a84d;fill-opacity:1" />
+      <path
+         d="m 15.854,10.146 a 0.5,0.5 0 0 1 0,0.708 l -3,3 a 0.5,0.5 0 0 1 -0.707,0 l -1.5,-1.5 a 0.50027817,0.50027817 0 0 1 0.707,-0.708 l 1.146,1.147 2.646,-2.647 a 0.5,0.5 0 0 1 0.708,0 z"
+         id="path861"
+         style="fill:#f7a84d;fill-opacity:1" />
+    </g>
+    <g
+       style="fill:#f7a84d;fill-opacity:1"
+       id="g2580"
+       transform="matrix(0.16666667,0,0,0.16666667,4.187389,5.2461795)">
+      <path
+         d="M 4,0 H 9.293 A 1,1 0 0 1 10,0.293 L 13.707,4 A 1,1 0 0 1 14,4.707 V 14 a 2,2 0 0 1 -2,2 H 4 A 2,2 0 0 1 2,14 V 2 A 2,2 0 0 1 4,0 Z m 5.5,1.5 v 2 a 1,1 0 0 0 1,1 h 2 z"
+         id="path2578"
+         style="fill:#f7a84d;fill-opacity:1" />
+    </g>
+    <path
+       fill-rule="evenodd"
+       d="m 5.5473462,3.1329286 c 0.039446,0 0.071424,0.023078 0.071424,0.051928 v 3.4265465 l 0.4493999,-0.329124 c 0.067424,-0.049313 0.1685607,0.024779 0.1011364,0.074092 l -0.5713921,0.417909 c -0.027907,0.020463 -0.073229,0.020685 -0.1011364,2.194e-4 L 4.925386,6.3568779 C 4.8579385,6.3075815 4.9590981,6.2329631 5.0265223,6.2822763 L 5.4759222,6.6114004 V 3.1848571 c 0,-0.028851 0.031978,-0.051928 0.071424,-0.051928 z"
+       id="path891"
+       sodipodi:nodetypes="ssccsccsccss"
+       style="fill:#000000;stroke-width:0.122166" />
+    <g
+       style="fill:#f7a84d;fill-opacity:1"
+       id="g2576"
+       transform="matrix(0.16666667,0,0,0.16666667,-1.7468316,4.079)">
+      <path
+         d="M 4,0 H 9.293 A 1,1 0 0 1 10,0.293 L 13.707,4 A 1,1 0 0 1 14,4.707 V 14 a 2,2 0 0 1 -2,2 H 4 A 2,2 0 0 1 2,14 V 2 A 2,2 0 0 1 4,0 Z m 5.5,1.5 v 2 a 1,1 0 0 0 1,1 h 2 z"
+         id="path2567"
+         style="fill:#f7a84d;fill-opacity:1" />
+    </g>
+    <path
+       fill-rule="evenodd"
+       d="m 3.8500421,3.2328535 c 0.017105,0.035934 0.00223,0.078749 -0.033706,0.095855 l -4.26789138,2.0316587 0.60481931,0.2142462 c 0.0906599,0.032183 0.0422332,0.1682458 -0.0484268,0.1360627 l -0.7683055,-0.2727356 c -0.0375894,-0.01329 -0.0575197,-0.054445 -0.0441309,-0.092002 l 0.27237781,-0.7681364 c 0.0321518,-0.090671 0.1689597,-0.042761 0.13677696,0.0479 L -0.51349789,5.2302352 3.75439,3.1985777 c 0.035934,-0.017105 0.078545,-0.00166 0.095652,0.034276 z"
+       id="path2506"
+       sodipodi:nodetypes="ssccsccsccss"
+       style="fill:#000000;stroke-width:0.144122" />
+    <g
+       style="fill:#f7a84d;fill-opacity:1"
+       id="g2584"
+       transform="matrix(0.16666667,0,0,0.16666667,9.1072203,4.6238068)">
+      <path
+         d="M 4,0 H 9.293 A 1,1 0 0 1 10,0.293 L 13.707,4 A 1,1 0 0 1 14,4.707 V 14 a 2,2 0 0 1 -2,2 H 4 A 2,2 0 0 1 2,14 V 2 A 2,2 0 0 1 4,0 Z m 5.5,1.5 v 2 a 1,1 0 0 0 1,1 h 2 z"
+         id="path2582"
+         style="fill:#f7a84d;fill-opacity:1" />
+    </g>
+    <path
+       fill-rule="evenodd"
+       d="m 7.066879,3.3937925 c 0.01906,-0.029168 0.057844,-0.037565 0.087012,-0.018505 l 3.464211,2.26386 -0.115585,-0.5497445 c -0.01727,-0.082435 0.106503,-0.1082671 0.123778,-0.025831 l 0.146397,0.698607 c 0.0072,0.034155 -0.01447,0.067814 -0.04865,0.074928 L 10.025726,5.9836934 C 9.9432964,6.0009965 9.9167392,5.8768974 9.9991748,5.8596226 L 10.549073,5.7447711 7.0848652,3.4809134 c -0.029168,-0.01906 -0.037048,-0.057953 -0.017986,-0.087121 z"
+       id="path2508"
+       sodipodi:nodetypes="ssccsccsccss"
+       style="fill:#000000;stroke-width:0.12618" />
+  </g>
+</svg>

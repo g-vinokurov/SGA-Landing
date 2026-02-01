@@ -1,0 +1,27 @@
+{% macro render_process_steps(steps) %}
+  {% for step in steps %}
+    <div class="process-step">
+      <div class="row d-flex justify-content-sm-center">
+        <div class="col-12 col-sm-5 order-3 order-sm-0 d-flex py-lg-3 justify-content-xxl-center step-picture-inner">
+          <img src="/static/img/process-step-{{ loop.index }}.svg" class="d-none d-sm-inline-block h-100 step-picture">
+        </div>
+        <div class="col-2 col-md-1 col-md-2 col-xxl-1 d-flex justify-content-center">
+          <div class="d-flex flex-column">
+            <div class="flex-grow-0 step-circle">
+              <img src="/static/img/step-{{ loop.index }}.svg" class="w-100">
+            </div>
+            <div class="flex-grow-1 w-100 d-flex justify-content-center py-3">
+              <div class="step-line"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-10 col-sm-5">
+          <div class="h-100 d-flex flex-column">
+            <h3 class="flex-grow-0 step-title">{{ step["title"] }}</h3>
+            <div class="flex-grow-1 step-description">{{ step["description"] }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  {% endfor %}
+{% endmacro %}

@@ -1,0 +1,1138 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="9.6000004"
+   height="5.4000001"
+   fill="currentColor"
+   class="bi bi-display"
+   viewBox="0 0 9.6000004 5.3999999"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="process-step-1.svg"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs8">
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect9730"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect9726"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect9342"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <linearGradient
+       id="linearGradient4628"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop4626" />
+    </linearGradient>
+  </defs>
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:snap-page="false"
+     inkscape:zoom="45.254834"
+     inkscape:cx="3.9885242"
+     inkscape:cy="3.0714951"
+     inkscape:window-width="1366"
+     inkscape:window-height="683"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g9815"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <g
+     id="g949"
+     transform="translate(0.9)">
+    <g
+       id="g903">
+      <g
+         style="fill:currentColor"
+         id="g1053"
+         transform="translate(-0.9)">
+        <g
+           id="g903-3"
+           transform="translate(0.9)">
+          <g
+             style="fill:currentColor"
+             id="g7601"
+             transform="matrix(0.4,0,0,0.4,0,-0.4)">
+            <path
+               style="fill:#f7a84d;fill-opacity:1;stroke-width:0.75"
+               d="m -0.8575,3.165 c 0.4999998,0 0.4999998,-0.75 0,-0.75 -0.4999998,0 -0.4999998,0.75 0,0.75 z"
+               id="path2488"
+               sodipodi:nodetypes="sss" />
+            <path
+               style="stroke-width:0.75"
+               d="m 0.6425,2.79 c 0,0.4999998 -0.75,0.4999998 -0.75,0 0,-0.4999998 0.75,-0.4999998 0.75,0 z"
+               id="path2486"
+               sodipodi:nodetypes="sss" />
+            <path
+               style="stroke-width:0.75"
+               d="m 1.3925,3.165 c 0.4999998,0 0.4999998,-0.75 0,-0.75 -0.4999998,0 -0.4999998,0.75 0,0.75 z"
+               id="path2-3"
+               sodipodi:nodetypes="sss" />
+            <path
+               d="m -0.75,1 c -0.8881674,0 -1.5,0.7179511 -1.5,1.4285717 V 13.0725 c 0,0.773828 0.646732,1.4275 1.5,1.4275 h 21 c 0.851685,0 1.5,-0.633135 1.5,-1.4275 V 2.4275 C 21.75,1.6453248 21.060917,1 20.25,1 Z m 21,0.4821428 c 0.552285,0 1,0.2728456 1,0.9453572 v 1.4653572 l -23,-7.143e-4 V 2.4275 c 0,-0.5325603 0.4477153,-0.9453572 1,-0.9453572 z M -1.75,13.0725 c 0,-2.899167 0,-8.6975 0,-8.6975 h 3.5 v 9.642858 c 0,0 -1.66666667,0 -2.5,0 -0.5522847,0 -1,-0.412696 -1,-0.945358 z m 4,0.945358 V 4.375 h 19 v 8.6975 c 0,0.532561 -0.447791,0.944989 -1,0.945 z"
+               id="path4"
+               sodipodi:nodetypes="sssssssssssccsssscccsscccssc"
+               style="stroke-width:0.98198" />
+          </g>
+          <g
+             style="fill:currentColor"
+             id="g848"
+             transform="matrix(1.6666667,0,0,1,-0.45,1.5)">
+            <g
+               style="fill:currentColor"
+               id="g46"
+               transform="translate(-3,-2.2)">
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path44"
+                 sodipodi:nodetypes="ssssss" />
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path1903"
+                 sodipodi:nodetypes="scsscs" />
+            </g>
+          </g>
+          <g
+             style="fill:currentColor"
+             id="g3228"
+             transform="matrix(1.6666667,0,0,1,-0.45,1.9)">
+            <g
+               style="fill:currentColor"
+               id="g3226"
+               transform="translate(-3,-2.2)">
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3222"
+                 sodipodi:nodetypes="ssssss" />
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3224"
+                 sodipodi:nodetypes="scsscs" />
+            </g>
+          </g>
+          <g
+             style="fill:currentColor"
+             id="g3236"
+             transform="matrix(1.6666667,0,0,1,-0.45,2.3)">
+            <g
+               style="fill:currentColor"
+               id="g3234"
+               transform="translate(-3,-2.2)">
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3230"
+                 sodipodi:nodetypes="ssssss" />
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3232"
+                 sodipodi:nodetypes="scsscs" />
+            </g>
+          </g>
+          <g
+             style="fill:currentColor"
+             id="g3244"
+             transform="matrix(1.6666667,0,0,1,-0.45,2.7)">
+            <g
+               style="fill:currentColor"
+               id="g3242"
+               transform="translate(-3,-2.2)">
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3238"
+                 sodipodi:nodetypes="ssssss" />
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3240"
+                 sodipodi:nodetypes="scsscs" />
+            </g>
+          </g>
+          <g
+             style="fill:currentColor"
+             id="g3252"
+             transform="matrix(1.6666667,0,0,1,-0.45,3.1)">
+            <g
+               style="fill:currentColor"
+               id="g3250"
+               transform="translate(-3,-2.2)">
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3246"
+                 sodipodi:nodetypes="ssssss" />
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3248"
+                 sodipodi:nodetypes="scsscs" />
+            </g>
+          </g>
+          <g
+             style="fill:currentColor"
+             id="g3260"
+             transform="matrix(1.6666667,0,0,1,-0.45,3.5)">
+            <g
+               style="fill:currentColor"
+               id="g3258"
+               transform="translate(-3,-2.2)">
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3254"
+                 sodipodi:nodetypes="ssssss" />
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3256"
+                 sodipodi:nodetypes="scsscs" />
+            </g>
+          </g>
+          <g
+             style="fill:currentColor"
+             id="g3268"
+             transform="matrix(1.6666667,0,0,1,-0.45,3.9)">
+            <g
+               style="fill:currentColor"
+               id="g3266"
+               transform="translate(-3,-2.2)">
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3262"
+                 sodipodi:nodetypes="ssssss" />
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3264"
+                 sodipodi:nodetypes="scsscs" />
+            </g>
+          </g>
+          <g
+             style="fill:currentColor"
+             id="g3276"
+             transform="matrix(1.6666667,0,0,1,-0.45,4.3)">
+            <g
+               style="fill:currentColor"
+               id="g3274"
+               transform="translate(-3,-2.2)">
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.07485762,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.07485762,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3270"
+                 sodipodi:nodetypes="ssssss" />
+              <path
+                 d="M 0,0.5 C 0,0.22385763 0.35099999,0 0.35099999,0 H 2.5 c 0.4583947,0 0.4732813,1 0,1 H 0.35099999 C 0.35099999,1 0,0.77614237 0,0.5 Z"
+                 style="fill:#f7a84d;fill-opacity:1"
+                 transform="matrix(0.2,0,0,0.2,3,2.2)"
+                 id="path3272"
+                 sodipodi:nodetypes="scsscs" />
+            </g>
+          </g>
+        </g>
+      </g>
+      <g
+         id="g915"
+         transform="matrix(1.062816,-0.20610801,0.20610801,1.062816,-1.3487589,0.02711439)">
+        <path
+           sodipodi:type="star"
+           style="fill:#f7a84d"
+           id="path851"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,0.99261309,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <rect
+           style="fill:#000000;fill-opacity:1;stroke-width:1.0214"
+           id="rect1287"
+           width="6.4000001"
+           height="0.039999999"
+           x="1.5"
+           y="-4.4400001"
+           transform="scale(1,-1)" />
+        <path
+           sodipodi:type="star"
+           style="fill:#f7a84d"
+           id="path1423"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,6.5926131,5.1588271)"
+           inkscape:transform-center-x="0.00022984642"
+           inkscape:transform-center-y="0.05753606" />
+        <path
+           sodipodi:type="star"
+           style="fill:#f7a84d"
+           id="path1425"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,5.8926131,5.1588271)"
+           inkscape:transform-center-x="0.00022984642"
+           inkscape:transform-center-y="0.05753606" />
+        <path
+           sodipodi:type="star"
+           style="fill:#f7a84d"
+           id="path1427"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,1.6926131,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <path
+           sodipodi:type="star"
+           style="fill:#f7a84d"
+           id="path1429"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,2.3926131,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <path
+           sodipodi:type="star"
+           style="fill:#f7a84d"
+           id="path1431"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,3.0926131,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <path
+           sodipodi:type="star"
+           style="fill:#f7a84d"
+           id="path1433"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,3.7926131,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <path
+           sodipodi:type="star"
+           style="fill:#f7a84d"
+           id="path1435"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,4.4926131,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <path
+           sodipodi:type="star"
+           style="fill:#f7a84d"
+           id="path1437"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,5.1926131,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1439"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,1.1328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1525"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,1.5328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1527"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,1.9328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1529"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,2.3328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1531"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,2.7328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1533"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,3.1328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1535"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,3.5328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1537"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,3.9328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1539"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,4.3328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1541"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,4.7328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1543"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,5.1328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1545"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,5.5328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1547"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,5.9328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1549"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,6.3328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1551"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,6.7328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="fill:#000000;fill-opacity:1"
+           id="path1861"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,7.1328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+      </g>
+      <g
+         id="g1023"
+         transform="matrix(0.78533671,0.49171221,-0.49171221,0.78533671,3.4748157,-2.4741275)">
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#f7a84d"
+           id="path971"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,0.99261309,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <rect
+           style="opacity:0.85;fill:#000000;fill-opacity:1;stroke-width:1.0214"
+           id="rect973"
+           width="6.4000001"
+           height="0.039999999"
+           x="1.5"
+           y="-4.4400001"
+           transform="scale(1,-1)" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#f7a84d"
+           id="path975"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,6.5926131,5.1588271)"
+           inkscape:transform-center-x="0.00022984642"
+           inkscape:transform-center-y="0.05753606" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#f7a84d"
+           id="path977"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,5.6921447,5.1588271)"
+           inkscape:transform-center-x="0.00022984642"
+           inkscape:transform-center-y="0.05753606" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#f7a84d"
+           id="path979"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,1.9921447,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#f7a84d"
+           id="path981"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,2.8921447,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#f7a84d"
+           id="path985"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,3.7926131,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#f7a84d"
+           id="path989"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.18419887,3.6284693e-4,3.6284693e-4,-0.18419887,4.7921447,5.1597066)"
+           inkscape:transform-center-x="0.00022987649"
+           inkscape:transform-center-y="0.057536061" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path991"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,1.1328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path993"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,1.6324148,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path995"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,2.1324148,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path999"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,2.7328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path1001"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,3.2324148,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path1005"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,3.8324148,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path1007"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,4.4324148,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path1011"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,5.0324148,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path1013"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,5.5328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path1017"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,6.1324148,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path1019"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,6.6324148,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+        <path
+           sodipodi:type="star"
+           style="opacity:0.6;fill:#000000;fill-opacity:1"
+           id="path1021"
+           inkscape:flatsided="false"
+           sodipodi:sides="3"
+           sodipodi:cx="4.9210048"
+           sodipodi:cy="3.233592"
+           sodipodi:r1="1.2537543"
+           sodipodi:r2="0.62687713"
+           sodipodi:arg1="0.52755969"
+           sodipodi:arg2="1.5747572"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 6.0042963,3.8647649 -1.0857745,-0.0043 -1.0857745,-0.0043 0.5466117,-0.938158 0.5466118,-0.938158 0.5391627,0.9424586 z"
+           transform="matrix(0.11512429,-2.2677934e-4,2.2677934e-4,0.11512429,7.1328832,3.9461886)"
+           inkscape:transform-center-x="0.00014379498"
+           inkscape:transform-center-y="-0.035960012" />
+      </g>
+      <g
+         id="g9815"
+         transform="translate(-1.0622718,-0.00801912)">
+        <path
+           style="fill:none;stroke:#000000;stroke-width:0.08;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           d="M 4.2448648,3.1011976 C 4.3939749,2.6042469 5.1448043,2.3250781 5.8512344,2.4990785 6.5576644,2.6730788 7.2191937,3.2990466 7.0697367,3.7947268 6.9202798,4.2904071 5.9603492,4.6569503 5.2542585,4.4842232 4.5481678,4.311496 4.0957547,3.5981483 4.2448648,3.1011976 Z"
+           id="path9340"
+           inkscape:path-effect="#path-effect9342"
+           inkscape:original-d="M 3.6425935,2.883621 C 4.394423,2.6054521 5.1452524,2.3262833 5.8950819,2.0461144 6.5576376,2.6731072 7.2191669,3.2990749 7.8797093,3.9240552 6.9207403,4.2916131 5.9608097,4.6581563 4.9998599,5.0237068 4.5484287,4.3113306 4.0960156,3.5979829 3.6425935,2.883621 Z" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:0.08;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           d="M 4.8588217,1.996087 C 5.6413885,1.8432303 6.731016,1.8097874 7.3087541,2.3297498 7.8864922,2.8497121 7.9532407,3.9219491 7.3445761,4.4288517 6.7359115,4.9357543 5.4509072,4.878315 4.635058,4.4956901 3.8192088,4.1130652 3.4730099,3.4041291 3.537208,2.912746 3.601406,2.4213628 4.0762549,2.1489436 4.8588217,1.996087 Z"
+           id="path9724"
+           inkscape:path-effect="#path-effect9726"
+           inkscape:original-d="M 4.5507926,1.8767029 C 5.6414201,1.84426 6.7310476,1.8108171 7.8196752,1.7763742 7.8874263,2.849654 7.9541748,3.9218909 8.0199246,4.9931493 6.7358689,4.9367077 5.4508646,4.8792684 4.1648347,4.820828 3.8196219,4.1128635 3.4734231,3.4039273 3.1262173,2.693977 3.6020852,2.4225468 4.0769341,2.1501276 4.5507926,1.8767029 Z" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:0.08;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           d="M 3.2360882,2.2339397 C 3.4887095,2.0451105 3.9877323,1.7753257 4.7691356,1.630366 5.5505389,1.4854063 6.6136551,1.4650991 7.2425559,1.6896709 7.8714567,1.9142426 8.0665905,2.3824492 8.1295895,2.972029 8.1925885,3.5616088 8.1240409,4.2728358 7.7587935,4.6497181 7.3935461,5.0266005 6.7306101,5.0700785 5.9127773,4.9805337 5.0949445,4.8909889 4.1220297,4.6681006 3.6056917,4.2554518 3.0893537,3.842803 3.0306763,3.2396028 3.0041651,2.8845541 2.9776539,2.5295054 2.9834669,2.4227688 3.2360882,2.2339397 Z"
+           id="path9728"
+           inkscape:path-effect="#path-effect9730"
+           inkscape:original-d="M 2.9893313,2.3150874 C 3.489354,2.0463026 3.9883768,1.7765179 4.4863996,1.5057331 5.5505584,1.486425 6.6136746,1.4661178 7.6758121,1.4448102 7.8719537,1.9140355 8.0670874,2.3822421 8.2612251,2.8494581 8.1936748,3.5617135 8.1251271,4.2729405 8.0555782,4.9831817 7.3936157,5.0276615 6.7306797,5.0711395 6.0667304,5.1136185 5.0947767,4.8917213 4.1218619,4.6688331 3.1479276,4.4449404 3.0902479,3.842716 3.0315706,3.2395158 2.9718921,2.6353035 2.9787052,2.5295627 2.9845182,2.4228261 2.9893313,2.3150874 Z" />
+      </g>
+    </g>
+  </g>
+</svg>
